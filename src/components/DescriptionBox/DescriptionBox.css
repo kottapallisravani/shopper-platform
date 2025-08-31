@@ -1,0 +1,90 @@
+.descriptionbox {
+  margin: 120px 170px;
+}
+
+/* Navigator container */
+.descriptionbox-navigator {
+  display: flex;
+  flex-wrap: wrap; /* allow wrapping on smaller screens */
+  gap: 10px;
+}
+
+/* Navigator box */
+.descriptionbox-nav-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  width: 171px;
+  height: 70px;
+  border: 1px solid #d0d0d0;
+  transition: all 0.3s ease;
+}
+
+.descriptionbox-nav-box:hover {
+  background: #f9f9f9;
+}
+
+/* Active/selected tab */
+.descriptionbox-nav-box .fade {
+  background: #f0f0f0;
+  color: #555;
+}
+
+/* Description content */
+.descriptionbox-description {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  border: 1px solid #d0d0d0;
+  padding: 48px;
+  padding-bottom: 70px;
+  line-height: 1.5;
+  color: #555;
+  border-radius: 8px;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .descriptionbox {
+    margin: 80px 50px;
+  }
+
+  .descriptionbox-nav-box {
+    width: 140px;
+    height: 60px;
+    font-size: 14px;
+  }
+
+  .descriptionbox-description {
+    padding: 30px;
+    padding-bottom: 50px;
+    gap: 20px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .descriptionbox {
+    margin: 50px 20px;
+  }
+
+  .descriptionbox-navigator {
+    flex-direction: column; /* stack tabs vertically */
+  }
+
+  .descriptionbox-nav-box {
+    width: 100%;
+    height: 50px;
+    font-size: 13px;
+  }
+
+  .descriptionbox-description {
+    padding: 20px;
+    padding-bottom: 40px;
+    gap: 15px;
+    font-size: 14px;
+  }
+}
